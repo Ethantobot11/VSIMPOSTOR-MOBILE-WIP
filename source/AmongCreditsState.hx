@@ -82,6 +82,8 @@ class AmongCreditsState extends MusicBeatState
     {
         super.create();
 
+		addTouchPad("UP_DOWN", "A_B");
+
         camFollowPos = new FlxObject(0, 0, 1, 1);
 
         FlxG.camera.zoom = 0.8;
